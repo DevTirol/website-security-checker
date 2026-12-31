@@ -1,0 +1,11 @@
+[project]
+name = "website-security-checker"
+version = "1.0.0"
+description = "A passive HTTP security-header checker for authorized website assessments"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+readme = "README.md"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
